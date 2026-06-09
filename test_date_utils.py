@@ -1,3 +1,7 @@
+# Autor: Jeshua Romero Guadarrama
+# Tarea 1: CI/CD e Ingesta Coherente de Datos
+# Curso: CI/CD para Workflows de Datos con Python
+
 from date_utils import normalizar_fecha
 
 

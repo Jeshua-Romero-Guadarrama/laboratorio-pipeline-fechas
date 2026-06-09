@@ -1,3 +1,8 @@
+# Autor: Jeshua Romero Guadarrama
+# Tarea 1: CI/CD e Ingesta Coherente de Datos
+# Curso: CI/CD para Workflows de Datos con Python
+
+
 def normalizar_fecha(cadena_fecha):
     """
     Normaliza una cadena de fecha al estandar ISO (YYYY-MM-DD).

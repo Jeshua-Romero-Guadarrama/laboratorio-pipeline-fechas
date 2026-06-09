@@ -2,6 +2,8 @@
 
 Micro-proyecto de la Tarea 1 del curso **CI/CD para Workflows de Datos con Python**.
 
+**Autor:** Jeshua Romero Guadarrama
+
 ## Descripcion
 
 Modulo de normalizacion de cadenas de fecha al formato ISO estandar (`YYYY-MM-DD`).
